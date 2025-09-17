@@ -1,0 +1,265 @@
+/*GENERAL STYLES*/
+/* Apply base styles to the body element */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f5ff; /* Light lavender background */
+    color: #2e2e2e; /* Default text colo */
+}
+
+/* Headings styling*/
+h1, h2, h3 {
+    color: #4b3a7c; /* Purple shade for titles */
+}
+
+/* Link styles*/
+a {
+    text-decoration: none;
+    color: #4b3a7c;
+}
+
+a:hover {
+    text-decoration: underline; /*Add underline on hover for clarity */
+}
+
+
+/*HEADER STYLES */
+
+/* Styles for the main header container */
+header {
+    background-color: #e6dcfa; /* Light purple background */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo and text side-by-side */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Space between logo and text */
+}
+
+/* Logo image size */
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+/* Title styles */
+.title-text h1 {
+    margin: 0;
+    font-size: 2.2em;
+}
+
+.title-text h3 {
+    margin: 5px 0 0 0;
+    font-weight: normal;
+}
+
+
+/* ========== NAVIGATION BAR ========== */
+
+/* Navigation container */
+nav {
+    margin-top: 15px;
+    background-color: #c2a9e2;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+/* Navigation links */
+nav a {
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+
+/* ========== HOMEPAGE CONTENT ========== */
+
+/* Container for homepage content */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Banner image */
+.container img {
+    width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 10px; /* Rounded corners */
+}
+
+/* Source reference list */
+.references {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Table for statistics */
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background-color: #f3e6ff;
+}
+
+/* Table cells */
+.stats-table th,
+.stats-table td {
+    border: 1px solid #b7a3d3;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Header row of table */
+.stats-table th {
+    background-color: #d8c4f0;
+    color: #333;
+}
+
+
+/* ========== FOOTER STYLES ========== */
+
+/* Footer container */
+footer {
+    background-color: #e6dcfa;
+    padding: 30px 20px;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+/* Contact and location sections in footer */
+footer .contact-locate {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Each contact block */
+footer .contact,
+footer .locate {
+    flex: 1 1 45%;
+}
+
+/* Recommended links */
+footer .recommended ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer .recommended li {
+    margin: 5px 0;
+}
+
+/* Footer copyright and top link */
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* ========== ABOUT US PAGE STYLES ========== */
+
+/* Outer box that holds the entire about us content */
+.about-box {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    border: 3px solid #4b3a7c;
+    border-radius: 12px;
+    background-color: #f3e6ff; /* Light purple */
+}
+
+/* Flex layout for "Who Are We" section */
+.about-content,
+.whoami {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap; /* Stack on small screens */
+}
+
+/* Text area inside about sections */
+.about-content .text,
+.whoami .text {
+    flex: 1 1 60%;
+    min-width: 280px;
+    color: #3c2a60;
+    line-height: 1.6;
+}
+
+/* Image container */
+.about-content .image,
+.whoami .image {
+    flex: 1 1 35%;
+    min-width: 200px;
+    text-align: center;
+}
+
+/* Image style in about section */
+.about-content .image img,
+.whoami .image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(75, 58, 124, 0.3); /* Subtle shadow */
+}
+
+/* Small text for image credits */
+.image-source {
+    font-size: 0.75rem;
+    color: #6d6d6d;
+    margin-top: 6px;
+}
+
+/*Profile image (circular)*/
+.profile-pic {
+    border-radius: 50%;
+    max-width: 200px;
+    height: auto;
+    box-shadow: 0 4px 10px rgba(75, 58, 124, 0.4);
+}
+
+
+/*RESPONSIVE DESIGN*/
+
+/*Mobile styles for smaller screens*/
+@media (max-width: 720px) {
+    /*Stack layout vertically*/
+    .about-content,
+    .whoami,
+    .logo-container,
+    .contact-locate {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /*Full width text/image on small screens*/
+    .about-content .text,
+    .whoami .text,
+    .about-content .image,
+    .whoami .image {
+        flex: 1 1 100%;
+    }
+
+    /*Smaller header titles*/
+    .title-text h1 {
+        font-size: 1.8em;
+    }
+
+    /*Stack nav links*/
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+}
